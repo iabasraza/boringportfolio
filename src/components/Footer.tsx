@@ -10,7 +10,7 @@ const sections = [
 const socials = [
   { label: 'GitHub', href: 'https://github.com/abbasrazaswe', icon: Github },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/abbasrazaswe', icon: Linkedin },
-  { label: 'Email', href: 'mailto:sabbasraza001@gmail.com', icon: Mail },
+  { label: 'Email', href: 'mailto:iabasraza@gmail.com', icon: Mail },
 ];
 
 export default function Footer() {
@@ -33,7 +33,7 @@ export default function Footer() {
           </nav>
           <div>
             <h2 className="mb-4 text-xs font-semibold uppercase text-neutral-500">Connect</h2>
-            <a href="mailto:sabbasraza001@gmail.com" className="text-sm break-all hover:underline underline-offset-4">sabbasraza001@gmail.com</a>
+            <a href="mailto:iabasraza@gmail.com" className="text-sm break-all hover:underline underline-offset-4">iabasraza@gmail.com</a>
             <div className="mt-4 flex gap-2">
               {socials.map(({ label, href, icon: Icon }) => (
                 <a
