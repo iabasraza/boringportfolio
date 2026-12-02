@@ -74,8 +74,8 @@ const Resume: React.FC = () => {
                   Click the button below to download the latest version of my resume in PDF format.
                 </p>
                 <motion.a
-                  href="/AbbasRaza-Resume.pdf"
-                  download="AbbasRaza-Resume.pdf"
+                  href="/cv.pdf"
+                  download="cv.pdf"
                   className="inline-flex items-center gap-3 w-full justify-center px-6 py-3 bg-neutral-900 dark:bg-neutral-100 text-white dark:text-black rounded-full shadow font-semibold text-base hover:bg-neutral-100 hover:text-black dark:hover:bg-neutral-900 dark:hover:text-white transition-all duration-300"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.98 }}

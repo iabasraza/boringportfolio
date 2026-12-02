@@ -6,7 +6,7 @@ const Hero: React.FC = () => {
   const socialLinks = [
     { label: 'GitHub', href: 'https://github.com/abbasrazaswe', icon: Github },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/abbasrazaswe', icon: Linkedin },
-    { label: 'Email', href: 'mailto:sabbasraza001@gmail.com', icon: Mail },
+    { label: 'Email', href: 'mailto:iabasraza@gmail.com', icon: Mail },
   ];
 
   const handleScrollTo = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {

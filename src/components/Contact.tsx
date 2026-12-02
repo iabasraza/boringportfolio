@@ -29,9 +29,9 @@ const Contact: React.FC = () => {
   };
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/abbasrazaswe', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/abbasrazatxt/', label: 'LinkedIn' },
-    { icon: BookOpen, href: 'https://medium.com/@abbasrazatxt', label: 'Medium' },
+    { icon: Github, href: 'https://github.com/iabasraza', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/iabasraza/', label: 'LinkedIn' },
+    { icon: BookOpen, href: 'https://medium.com/@iabasraza', label: 'Medium' },
   ];
 
   return (
@@ -72,7 +72,7 @@ const Contact: React.FC = () => {
             {/* Direct Contact Details */}
             <div className="space-y-3.5">
               <a
-                href="mailto:sabbasraza001@gmail.com"
+                href="mailto:iabasraza@gmail.com"
                 className="flex items-center gap-4 p-4 rounded-xl bg-neutral-50 dark:bg-neutral-900 border border-neutral-200/80 dark:border-neutral-800/80 hover:border-neutral-400 dark:hover:border-neutral-600 transition-all duration-200 group"
               >
                 <div className="w-11 h-11 rounded-lg bg-neutral-100 dark:bg-neutral-800 flex items-center justify-center text-neutral-700 dark:text-neutral-300 group-hover:text-black dark:group-hover:text-white transition-colors">
@@ -81,7 +81,7 @@ const Contact: React.FC = () => {
                 <div>
                   <div className="text-xs font-medium text-neutral-500 dark:text-neutral-400">Email</div>
                   <div className="text-base font-semibold text-neutral-900 dark:text-neutral-100 group-hover:underline">
-                    sabbasraza001@gmail.com
+                    iabasraza@gmail.com
                   </div>
                 </div>
               </a>
